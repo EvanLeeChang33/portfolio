@@ -11,11 +11,12 @@ featured: true
 
 ## Design Objectives and Constraints
 | Parameter | Value |
-|---|---|
+| --- | --- |
 | Bridge span | 12 m |
-| Bridge width | 2 m |
-| Maximum load | 30 kN |
-| Factor of safety | 2.0 |
+| Truss height | 2.0–3.0 m |
+| Bridge width | 2.0 m |
+| Maximum vertical load | 30 kN |
+| Minimum factor of safety | 2.0 |
 | Maximum allowable vertical deflection | 25 mm |
 | Support conditions | Pin and roller |
 | Structural configuration | Planar, pin-jointed truss |
