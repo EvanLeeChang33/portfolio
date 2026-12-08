@@ -5,6 +5,8 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+[I am pursuing biomedical engineering with a concentration in biomechanics. I 
+love working on projects that involve human movement and involve sports
+performance and athlete longevity. I am looking for internships or research
+groups that work with professional baseball players to optimize kinetic chains,
+release points, bat angles, and other metrics to improve performance.]
