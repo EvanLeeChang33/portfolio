@@ -70,11 +70,41 @@ Additional:
 
 ## Member-Force Analysis
 
+<details>
+  <summary style="cursor: pointer; font-weight: bold;">
+    View Complete Member-Force Calculations
+  </summary>
+  <iframe
+    src="{{ '/assets/member-force-analysis.pdf' | relative_url }}"
+    width="100%"
+    height="800px"
+    title="Member-Force Analysis"
+    style="border: 1px solid #ddd; margin-top: 15px;">
+  </iframe>
+</details>
+
+[Open Member-Force Analysis (PDF)]({{ '/assets/member-force-analysis.pdf' | relative_url }})
+
 ## Material and Cross-Section Selection
 
 ## Stress and Factor of Safety Analysis
 
 ## Vertical Deflection Analysis
+
+<details>
+  <summary style="cursor: pointer; font-weight: bold;">
+    View Complete Vertical Deflection Calculations
+  </summary>
+  <iframe
+    src="{{ '/assets/vertical-deflection-analysis.pdf' | relative_url }}"
+    width="100%"
+    height="800px"
+    title="Vertical Deflection Analysis"
+    style="border: 1px solid #ddd; margin-top: 15px;">
+  </iframe>
+</details>
+
+[Open Vertical Deflection Analysis (PDF)]({{ '/assets/vertical-deflection-analysis.pdf' | relative_url }})
 
 ## Total Structural Mass Calculations
 
