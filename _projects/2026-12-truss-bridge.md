@@ -1,4 +1,3 @@
-
 ---
 title: "Lightweight Pedestrian Truss Bridge"
 description: "Structural design and weight optimization of a pedestrian truss bridge."
