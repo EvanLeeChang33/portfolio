@@ -2,6 +2,7 @@
 ---
 title: "Lightweight Pedestrian Truss Bridge"
 description: "Structural design and weight optimization of a pedestrian truss bridge."
+year: 2026
 technologies: [Statics, Mechanics of Materials, Structural Analysis]
 image: assets/images/final-design.jpg
 imagealt: Engineering drawing of a pedestrian truss bridge
