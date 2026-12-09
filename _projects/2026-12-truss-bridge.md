@@ -89,6 +89,19 @@ Additional:
 
 ## Stress and Factor of Safety Analysis
 
+<figure style="text-align: center;">
+  <img src="{{ '/assets/images/stress-and-factor-of-safety-analysis.jpg' | relative_url }}"
+       alt="Parametric spreadsheet for stress and factor of safety analysis"
+       style="width: 100%; height: auto;">
+  <figcaption>
+    <em>Figure 4. Parametric spreadsheet incorporating material properties, member self-weight, internal forces, and factor of safety calculations.</em>
+  </figcaption>
+</figure>
+
+<a href="https://docs.google.com/spreadsheets/d/1RGx_LIMOi6WaaeRRq_V9hFSvMxRh8G43XRWPS3wwqco/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+  View Parametric Design Spreadsheet (Google Sheets)
+</a>
+
 ## Vertical Deflection Analysis
 
 <details>
@@ -117,7 +130,7 @@ Additional:
        alt="Final pedestrian truss bridge design"
        style="width: 100%; height: auto;">
   <figcaption>
-    <em>Figure 4. Final pedestrian truss bridge design.</em>
+    <em>Figure 5. Final pedestrian truss bridge design.</em>
   </figcaption>
 </figure>
 
